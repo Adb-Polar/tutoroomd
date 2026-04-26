@@ -44,5 +44,14 @@ This project is inspired by the "Tulong Dunong" program of Pisay, which encourag
 ## Expected Outcome
 A platform where students can easily find help in their studies and where other students can volunteer to teach, creating a supportive learning community.
 
+# Chapter 2
+
+## RRL Subtopics
+- Academic Inadequacy 
+- Academic skill gaps between students in rural and urban area
+- Peer tutoring and its effectiveness
+- Advantage of a technology-mediated environment for peer learning
+
+
 ---
 This document is made to give clear and simple context about the project so AI can generate a complete and accurate capstone paper.
